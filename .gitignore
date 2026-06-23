@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-electron/
+release/
+release-*/
+release-out/
+_asar_check/
+asar-extract/
+*.log
+.DS_Store
+Thumbs.db
