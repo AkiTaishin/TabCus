@@ -1,7 +1,5 @@
 # Split Explorer
 
-Tablacus Explorer の [Split アドオン](https://tablacus.github.io/wiki/addons/split.html) を参考にした、分割表示対応の Windows ファイルエクスプローラーです。
-
 ## 機能
 
 - **分割レイアウト**（Tablacus Explorer の Split アドオンと同様）
